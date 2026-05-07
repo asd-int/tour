@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/uikit/[uikit-version]/css/uikit.min.css" />
+</head>
+<body>
+<div class="uk-card uk-card-body">
+    <h3 class="uk-card-title">Туры</h3>
+    {% for item in my_tours %}
+        <p>Название туроператора: {{item.touroperator_id.name}}</p>
+        <p>Страна назначения: {{item.napravlenie_id.country}}</p>
+        <p>Тип перелета: {{item.tip_id.name}}</p>
+        <p>Уровень комфорта: {{item.comfort_level}}</p>
+        <p>Название отеля: {{item.hotel_id.name}}</p>
+        <p>Дата вылета: {{item.perelet_id.date_vilet}}</p>
+    {% endfor %}
+</div>
+
+
+
+</body>
+</html>
